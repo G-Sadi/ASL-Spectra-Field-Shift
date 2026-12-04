@@ -5,7 +5,7 @@
 
 [![NASA Space Apps 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026%20Global%20Challenge-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)](https://www.spaceappschallenge.org/)
 [![Team ASL Spectra](https://img.shields.io/badge/Team-ASL__Spectra%20(Mymensingh%2C%20BD)-10b981?style=for-the-badge&logo=target&logoColor=white)](https://www.spaceappschallenge.org/2026/find-a-team/asl_spectra/)
-[![Live Prototype](https://img.shields.io/badge/Live%20Prototype-GitHub%20Pages-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/)
+[![Live Prototype](https://img.shields.io/badge/Live%20Prototype-GitHub%20Pages-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://g-sadi.github.io/ASL-Spectra-Field-Shift/)
 [![NASA Telemetry](https://img.shields.io/badge/NASA%20Data-SMAP%20%7C%20MODIS%20%7C%20POWER%20%7C%20MERRA--2%20%7C%20ECOSTRESS-0284c7?style=for-the-badge&logo=nasa&logoColor=white)](https://earthdata.nasa.gov/)
 [![3D Engine](https://img.shields.io/badge/3D%20Engine-Three.js%20WebGL%20(60FPS)-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![GIS Engine](https://img.shields.io/badge/GIS-64--Zilla%20Esri%20Satellite-16a34a?style=for-the-badge&logo=leaflet&logoColor=white)](https://leafletjs.com/)
@@ -18,7 +18,7 @@
 
 | 🌐 Live Interactive Web Prototype | 🚀 Official NASA Space Apps Team Page | 🎬 Official Video Demonstration |
 | :---: | :---: | :---: |
-| [**Launch Field Shift Live**](https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/) | [**View Team ASL Spectra Profile**](https://www.spaceappschallenge.org/2026/find-a-team/asl_spectra/) | [**Watch Official Pitch on YouTube**](https://www.youtube.com/@team-spectra_2026) |
+| [**Launch Field Shift Live**](https://g-sadi.github.io/ASL-Spectra-Field-Shift/) | [**View Team ASL Spectra Profile**](https://www.spaceappschallenge.org/2026/find-a-team/asl_spectra/) | [**Watch Official Pitch on YouTube**](https://www.youtube.com/@team-spectra_2026) |
 
 </div>
 
@@ -56,7 +56,7 @@ NASA, NOAA, and ESA maintain world-class Earth Observation missions generating p
 
 ## ⚡ 30-Second Judge Quick-Test Guide (Live Evaluation)
 
-Judges can evaluate the full application in under two minutes by following this 5-point walkthrough on our live website: [**https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/**](https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/):
+Judges can evaluate the full application in under two minutes by following this 5-point walkthrough on our live website: [**https://g-sadi.github.io/ASL-Spectra-Field-Shift/**](https://g-sadi.github.io/ASL-Spectra-Field-Shift/):
 
 ```
 +--------------------------------------------------------------------------------------------------+

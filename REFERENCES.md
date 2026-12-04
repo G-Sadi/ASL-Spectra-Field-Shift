@@ -3,8 +3,8 @@
 **Team Name:** Team ASL Spectra  
 **Project:** FieldShift (Adaptive Smart Farming & Low-Bandwidth AI Assistant)  
 **Authors:** Monjir Bin Morshed Sadi & Fahmida Ahmed  
-**Live Application:** [https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/](https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/)  
-**GitHub Repository:** [https://github.com/g-sadi/Nasa-Space-Apps-Challenge-website](https://github.com/g-sadi/Nasa-Space-Apps-Challenge-website)  
+**Live Application:** [https://g-sadi.github.io/ASL-Spectra-Field-Shift/](https://g-sadi.github.io/ASL-Spectra-Field-Shift/)  
+**GitHub Repository:** [https://github.com/g-sadi/ASL-Spectra-Field-Shift](https://github.com/g-sadi/ASL-Spectra-Field-Shift)  
 
 ---
 
@@ -96,7 +96,7 @@ To ensure mathematical precision across Bangladesh's agricultural geography, NAS
 
 ## 5. Judge Verification Instructions
 NASA Space Apps judges can independently verify our data integration:
-1. **Live Web Inspection:** Open the [FieldShift Web Application](https://g-sadi.github.io/Nasa-Space-Apps-Challenge-website/).
+1. **Live Web Inspection:** Open the [FieldShift Web Application](https://g-sadi.github.io/ASL-Spectra-Field-Shift/).
 2. **Inspect Satellite Mapping:** Navigate to **Land & Weather**, select any district (e.g., *Cumilla, Cox's Bazar, or Bogura*), and observe the instant Haversine river calculation and satellite layer reload.
 3. **3D Scene Verification:** Open your browser's Developer Tools Console (`F12`), interact with the **3D Live Field**, switch between *Dawn*, *Noon*, and *Night*, and note the 0ms WebGL scene updates and live solar angle recalculations.
 4. **NASA Telemetry Hub Modal:** Click **NASA কৃষি ডেটা** inside the 3D controls to review the embedded live telemetry source breakdown and community AG API mapping.
