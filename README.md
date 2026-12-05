@@ -166,7 +166,7 @@ Proudly engineered for the **2026 NASA International Space Apps Challenge** by *
 
 ## 📜 License & Open-Source Attribution
 
-This project is licensed under the **MIT License** — open-sourced for the benefit of smallholder farmers, researchers, and agronomists worldwide.
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details. Open-sourced for the benefit of smallholder farmers, researchers, and agronomists worldwide.
 
 All NASA satellite data, products, and APIs utilized in Field Shift comply with the [NASA Open Data Policy](https://www.nasa.gov/open/data.html) and US Federal Open Science guidelines. Satellite basemaps are provided by Esri World Imagery under open GIS evaluation terms.
 
